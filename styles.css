@@ -169,3 +169,38 @@ main > section#get { border-top: 0; padding-top: 16px; }
   .cta-row .btn { flex: 1 1 100%; justify-content: center; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* tool and reference pages */
+.article.wide { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+.article.wide .prose { max-width: 60rem; }
+.article.wide .side { position: static; max-width: 26rem; }
+.xbody h3 { font-size: 1.1rem; margin-top: 8px; }
+.xbody figure { margin: 0; }
+.xbody figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 8px; }
+.xbody svg { max-width: 100%; height: auto; display: block; }
+.scroll { overflow-x: auto; min-width: 0; }
+.prose > * { min-width: 0; }
+.fhero .noprint { margin-top: 20px; }
+.data { border-collapse: collapse; width: 100%; font-size: 0.96rem; }
+.data th, .data td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); color: var(--soft); }
+.data th { color: var(--ink); font-weight: 700; }
+.tool { background: var(--tint); border-radius: 16px; padding: 20px; display: grid; gap: 14px; }
+.tool label { display: grid; gap: 6px; font-weight: 600; color: var(--ink); font-size: 0.95rem; }
+.tool input, .tool select { font: inherit; padding: 10px 12px; border-radius: 10px; border: 1.5px solid var(--strong);
+  background: var(--surface); color: var(--ink); max-width: 100%; }
+.tool .row { display: flex; flex-wrap: wrap; gap: 14px; align-items: end; }
+.tool output, .tool .out { display: block; font-size: 1.15rem; font-weight: 700; color: var(--ink); }
+button.btn { font: inherit; font-weight: 700; cursor: pointer; }
+.chips, .prose ul.chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; }
+.chips a { display: inline-block; padding: 6px 12px; border: 1.5px solid var(--strong); border-radius: 999px;
+  text-decoration: none; color: var(--ink); font-size: 0.92rem; }
+.chips a:hover { border-color: var(--link); }
+.xlist { margin: 8px 0 20px; }
+@media print {
+  .top, .foot, .side, .crumbs, .noprint, #get, #faq { display: none !important; }
+  body { background: #fff; color: #000; }
+  .fhero *, .prose, .prose * { color: #000 !important; }
+  .lede { font-size: 1rem; }
+  .article { display: block; padding: 0; }
+  .fhero { padding: 0 0 12px; }
+}

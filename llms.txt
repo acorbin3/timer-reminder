@@ -35,6 +35,61 @@ Timer Reminder is a mobile app by Backflipped Studios LLC (https://backflippedst
 - [How to keep track of an eye drop schedule](https://acorbin3.github.io/timer-reminder/guides/keep-track-of-eye-drops/): One chart, bottles you can tell apart and a reminder per bottle. Organization tips for an eye drop schedule.
 - [Things worth setting a repeating interval reminder for](https://acorbin3.github.io/timer-reminder/guides/things-to-set-recurring-reminders-for/): Ideas for reminders that repeat every few minutes, hours or days, and the tasks better left to a clock alarm.
 
+## Every N hours
+
+- [Every N hours: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/): Clock time charts and calculators for every 2, 3, 4, 6, 8 and 12 hours, and more.
+- [Every 2 hours: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-2-hours/): 12 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
+- [Every 3 hours: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-3-hours/): 8 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
+- [Every 4 hours: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-4-hours/): 6 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
+- [Every 5 hours: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-5-hours/): 4 or 5 times a day, on clock times that move daily. Day by day chart and calculator.
+- [Every 6 hours: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-6-hours/): 4 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
+- [Every 8 hours: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-8-hours/): 3 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
+- [Every 10 hours: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-10-hours/): 2 or 3 times a day, on clock times that move daily. Day by day chart and calculator.
+- [Every 12 hours: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-12-hours/): 2 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
+- [Every 24 hours: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-24-hours/): Once a day at a fixed clock time. How that differs from once a day, and a calculator.
+- [Every 36 hours: which days and times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-36-hours/): A day and a half: morning one time, evening the next. Calendar, weekday pattern and calculator.
+- [Every 48 hours: which days and times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-48-hours/): Every other day at the same clock time. Which weekdays it lands on, and a calculator.
+- [Every 72 hours: which days and times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-72-hours/): Every third day at the same clock time. Which weekdays it lands on, and a calculator.
+- [Every hour: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-hour/): 24 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
+- [Every 90 minutes: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-90-minutes/): 16 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
+- [Every 45 minutes: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-45-minutes/): 32 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
+- [Every 30 minutes: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-30-minutes/): 48 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
+- [Every 20 minutes: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-20-minutes/): 72 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
+- [Every 15 minutes: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-15-minutes/): 96 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
+
+## Time calculators
+
+- [Time calculators for hours, intervals and schedules](https://acorbin3.github.io/timer-reminder/time-calculators/): Calculators for adding hours, hours between times, times a day and repeating schedules.
+- [What time will it be in a number of hours?](https://acorbin3.github.io/timer-reminder/time-calculators/what-time-will-it-be/): Add hours and minutes to a start time and see the clock time and the day it lands on.
+- [Hours between two times](https://acorbin3.github.io/timer-reminder/time-calculators/hours-between-two-times/): Hours and minutes between two clock times, as decimal hours too. Works across midnight.
+- [How many times a day is every N hours?](https://acorbin3.github.io/timer-reminder/time-calculators/how-many-times-a-day/): Turn an interval into a count: times in 24 hours and times while you are awake.
+- [Next time calculator](https://acorbin3.github.io/timer-reminder/time-calculators/next-time-calculator/): Last time plus an interval gives the next time and the ones after. Arithmetic only.
+- [How many hours apart is N times a day?](https://acorbin3.github.io/timer-reminder/time-calculators/times-a-day-to-hours/): Turn times a day into hours apart, around the clock or across your waking hours.
+- [Repeating schedule builder](https://acorbin3.github.io/timer-reminder/time-calculators/repeating-schedule-builder/): Start time, interval and an end: get a printable tick-off list of every time.
+- [Countdown to a time](https://acorbin3.github.io/timer-reminder/time-calculators/countdown-to-a-time/): A live countdown in hours, minutes and seconds to any clock time, today or tomorrow.
+- [Online repeating timer](https://acorbin3.github.io/timer-reminder/time-calculators/repeating-timer/): An interval timer in your browser that beeps every few minutes and restarts by itself.
+- [Add or subtract time](https://acorbin3.github.io/timer-reminder/time-calculators/add-or-subtract-time/): Add or subtract hours and minutes from a clock time, or total several lengths of time.
+- [Minutes to hours converter](https://acorbin3.github.io/timer-reminder/time-calculators/minutes-to-hours/): Minutes to hours and minutes, minutes to decimal hours, and back again, with a chart.
+- [Hours to days converter](https://acorbin3.github.io/timer-reminder/time-calculators/hours-to-days/): Convert hours to days and see what weekday and time a number of hours from a start lands on.
+- [24-hour time converter and chart](https://acorbin3.github.io/timer-reminder/time-calculators/24-hour-time-converter/): Convert 24-hour time to AM and PM and back, with a chart of all 24 hours.
+
+## Printable charts
+
+- [Printable charts and logs](https://acorbin3.github.io/timer-reminder/printable-charts/): Blank one-page charts and logs to print for medicines, water, habits and care routines.
+- [Printable medication log](https://acorbin3.github.io/timer-reminder/printable-charts/medication-log/): A one-page log with a line for each time a medicine is given: date, time, name, initials.
+- [Printable weekly medication chart](https://acorbin3.github.io/timer-reminder/printable-charts/weekly-medication-chart/): One row per medicine and time, with a tick box for each day of the week.
+- [Printable log for alternating two medicines](https://acorbin3.github.io/timer-reminder/printable-charts/alternating-two-medicines-log/): Two side-by-side columns, one per medicine, to record which was given and when.
+- [Printable weekly pill organizer checklist](https://acorbin3.github.io/timer-reminder/printable-charts/weekly-pill-organizer-checklist/): A sheet laid out like a 7-day pill box, with Filled and Taken boxes for each compartment.
+- [Printable medication list](https://acorbin3.github.io/timer-reminder/printable-charts/medication-list/): A blank one-page list of your medicines, allergies and contacts to take to appointments.
+- [Printable eye drops schedule chart](https://acorbin3.github.io/timer-reminder/printable-charts/eye-drops-schedule-chart/): A weekly chart for up to three eye drop bottles, with a circle to tick for each time.
+- [Printable pet medication log](https://acorbin3.github.io/timer-reminder/printable-charts/pet-medication-log/): A two-week chart for a pet's medicine with time and initials for each time of day.
+- [Printable daily water tracker](https://acorbin3.github.io/timer-reminder/printable-charts/daily-water-tracker/): A week of cup outlines to tick off, one row per day, with no targets.
+- [Printable habit tracker by the hour](https://acorbin3.github.io/timer-reminder/printable-charts/habit-tracker-by-the-hour/): A weekly grid with a column for every hour, for habits repeated through the day.
+- [Printable baby feeding and diaper log](https://acorbin3.github.io/timer-reminder/printable-charts/baby-feeding-and-diaper-log/): A one-page daily log with a row per hour for feeds, diapers and sleep.
+- [Printable blood pressure log](https://acorbin3.github.io/timer-reminder/printable-charts/blood-pressure-log/): Fourteen days of morning and evening readings: time, systolic, diastolic, pulse, notes.
+- [Printable temperature log](https://acorbin3.github.io/timer-reminder/printable-charts/temperature-log/): Fourteen rows for readings and medicines given, plus a blank graph you scale yourself.
+- [Printable hourly rounding and turning log](https://acorbin3.github.io/timer-reminder/printable-charts/hourly-rounding-log/): A 24-hour sheet for carers: time checked, position, toilet, drink and initials each hour.
+
 ## Common questions
 
 - Is Timer Reminder free? Yes. It is free, with no ads, no purchases, no subscription and no account.
