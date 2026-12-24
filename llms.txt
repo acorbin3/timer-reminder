@@ -1,0 +1,49 @@
+# Timer Reminder
+
+> Repeating reminders for medication, water or anything else, at an interval you choose.
+
+Timer Reminder is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: Google Play. Free, with no ads, no purchases and no account. Contact: hello@backflippedstudios.com
+
+## Get the app
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.corbin.timer_reminder)
+
+## Features
+
+- [Timer Reminder overview](https://acorbin3.github.io/timer-reminder/): Set a reminder to repeat every few hours for medication, water or anything else. The alarm stays due until you answer it. Free, no ads, no account.
+- [A reminder that repeats every few hours](https://acorbin3.github.io/timer-reminder/reminder-every-few-hours/): Set a reminder to repeat every 30 minutes, every 2 hours, every 4 hours or any gap you type in. Free Android app with no ads and no account.
+- [A reminder that keeps reminding until you answer it](https://acorbin3.github.io/timer-reminder/reminder-that-keeps-reminding/): A due reminder fills the screen and waits for Taken, Snooze or Skip. Miss it and it is still waiting when you open the app. Free on Android.
+- [A medication reminder for the week after surgery](https://acorbin3.github.io/timer-reminder/post-surgery-medication-reminder/): Keep several medicines on their own intervals after surgery. Timer Reminder alerts you on the schedule you set and logs each answer. Free on Android.
+- [Track which medicine you took when you are alternating](https://acorbin3.github.io/timer-reminder/alternating-medication-tracker/): List two medicines on one reminder and tap the one you took. The next alarm shows what you recorded last time and when. Free on Android, no account.
+- [A water reminder app with no ads and no account](https://acorbin3.github.io/timer-reminder/water-reminder-no-ads/): A plain drink-water reminder at the interval you choose. No ads, no account, no subscription, and nothing leaves your phone. Free on Android.
+- [Repeating reminders with quiet hours](https://acorbin3.github.io/timer-reminder/reminders-with-quiet-hours/): Set quiet hours so repeating reminders stay silent overnight. A reminder that comes due in that window alerts when it ends. Free on Android.
+
+## Guides
+
+- [How to set a reminder that repeats every few hours on Android](https://acorbin3.github.io/timer-reminder/guides/set-hourly-reminders-on-android/): Android's built-in apps repeat by day. Three ways to get a reminder every hour or every few hours instead.
+- [Interval reminders and clock-time alarms: how they differ](https://acorbin3.github.io/timer-reminder/guides/interval-reminders-vs-clock-alarms/): Clock alarms ring at set times. Interval reminders ring a set gap after the last one. When to use each.
+- [Why phone reminders get missed and how to make them harder to ignore](https://acorbin3.github.io/timer-reminder/guides/why-you-miss-phone-reminders/): Reminders fail when they are quiet, badly timed or gone after one swipe. Practical ways to fix each problem.
+- [Reminder notifications not going off on Android: what to check](https://acorbin3.github.io/timer-reminder/guides/android-reminder-notifications-not-working/): Late, silent or missing reminders on Android usually come down to four settings. Check them in this order.
+- [How to keep track of several medicines after surgery](https://acorbin3.github.io/timer-reminder/guides/keep-track-of-medications-after-surgery/): One list from your discharge papers, one log of every dose and a reminder per medicine. How to set it up.
+- [How to keep track when you are alternating two medicines](https://acorbin3.github.io/timer-reminder/guides/keep-track-of-alternating-medicines/): Record the name and time of every dose in one place, so the last line always shows which medicine came last.
+- [What to do when you can't remember if you took your medicine](https://acorbin3.github.io/timer-reminder/guides/cant-remember-if-i-took-my-medicine/): Do not guess. How to check, who to ask, and simple ways to leave a mark each time you take a dose.
+- [How to remember to drink water during the day](https://acorbin3.github.io/timer-reminder/guides/how-to-remember-to-drink-water/): Keep water in sight, attach it to habits you already have, and add a timed nudge for the long gaps.
+- [How to keep a simple log of when you last did something](https://acorbin3.github.io/timer-reminder/guides/log-when-you-last-did-something/): Three low-effort ways to record when you last did a recurring task, and how to make the habit last.
+- [Quiet hours vs Do Not Disturb: keeping reminders silent at night](https://acorbin3.github.io/timer-reminder/guides/quiet-hours-vs-do-not-disturb/): Do Not Disturb silences the whole phone. Quiet hours hold one app's alerts. What each does to overnight reminders.
+- [How to remind yourself to stand up, stretch and take breaks](https://acorbin3.github.io/timer-reminder/guides/remind-yourself-to-take-breaks/): Pick a gap you will keep to, name the action, and choose a tool that repeats without being restarted.
+- [How to remember to give your pet its medicine](https://acorbin3.github.io/timer-reminder/guides/remember-to-give-pet-medicine/): A chart by the medicine, one person in charge of each dose and a reminder that waits for an answer.
+- [How to keep track of an eye drop schedule](https://acorbin3.github.io/timer-reminder/guides/keep-track-of-eye-drops/): One chart, bottles you can tell apart and a reminder per bottle. Organization tips for an eye drop schedule.
+- [Things worth setting a repeating interval reminder for](https://acorbin3.github.io/timer-reminder/guides/things-to-set-recurring-reminders-for/): Ideas for reminders that repeat every few minutes, hours or days, and the tasks better left to a clock alarm.
+
+## Common questions
+
+- Is Timer Reminder free? Yes. It is free, with no ads, no purchases, no subscription and no account.
+- Is Timer Reminder available for iPhone? The Android version is on Google Play now. The iPhone and iPad version is coming soon.
+- Where is my data stored? On your device only. The app makes no network requests and has no analytics, and uninstalling it removes your reminders and history.
+- What happens if I miss a reminder? It stays due. When you open the app the alarm appears and shows how long ago it was due, so you can answer it then.
+- Is Timer Reminder a medical app? No. It is a reminder tool that is not a medical device and gives no medical advice. It reminds you at the intervals you set, so follow the instructions of your doctor or pharmacist.
+- Why did an alert arrive late or not at all? Your phone can delay or silence notifications, for example in Do Not Disturb or battery saver. Keep notifications allowed for the app, and do not rely on it as your only safeguard for critical medication.
+
+## Optional
+
+- [Full text of every page](https://acorbin3.github.io/timer-reminder/llms-full.txt)
