@@ -1,0 +1,5 @@
+# Timer Reminder website
+
+Landing pages for Timer Reminder by Backflipped Studios. Live at https://acorbin3.github.io/timer-reminder/
+
+These files are generated. Edit the copy in the `app-landing-pages` project (`content/timer-reminder.json`) and run `python3 build.py timer-reminder`, then commit and push this folder.
