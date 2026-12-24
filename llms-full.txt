@@ -10,85 +10,85 @@ Timer Reminder is a mobile app by Backflipped Studios LLC (https://backflippedst
 
 ## Features
 
-- [Timer Reminder overview](https://acorbin3.github.io/timer-reminder/): Set a reminder to repeat every few hours for medication, water or anything else. The alarm stays due until you answer it. Free, no ads, no account.
-- [A reminder that repeats every few hours](https://acorbin3.github.io/timer-reminder/reminder-every-few-hours/): Set a reminder to repeat every 30 minutes, every 2 hours, every 4 hours or any gap you type in. Free Android app with no ads and no account.
-- [A reminder that keeps reminding until you answer it](https://acorbin3.github.io/timer-reminder/reminder-that-keeps-reminding/): A due reminder fills the screen and waits for Taken, Snooze or Skip. Miss it and it is still waiting when you open the app. Free on Android.
-- [A medication reminder for the week after surgery](https://acorbin3.github.io/timer-reminder/post-surgery-medication-reminder/): Keep several medicines on their own intervals after surgery. Timer Reminder alerts you on the schedule you set and logs each answer. Free on Android.
-- [Track which medicine you took when you are alternating](https://acorbin3.github.io/timer-reminder/alternating-medication-tracker/): List two medicines on one reminder and tap the one you took. The next alarm shows what you recorded last time and when. Free on Android, no account.
-- [A water reminder app with no ads and no account](https://acorbin3.github.io/timer-reminder/water-reminder-no-ads/): A plain drink-water reminder at the interval you choose. No ads, no account, no subscription, and nothing leaves your phone. Free on Android.
-- [Repeating reminders with quiet hours](https://acorbin3.github.io/timer-reminder/reminders-with-quiet-hours/): Set quiet hours so repeating reminders stay silent overnight. A reminder that comes due in that window alerts when it ends. Free on Android.
+- [Timer Reminder overview](https://backflippedstudios.com/timer-reminder/): Set a reminder to repeat every few hours for medication, water or anything else. The alarm stays due until you answer it. Free, no ads, no account.
+- [A reminder that repeats every few hours](https://backflippedstudios.com/timer-reminder/reminder-every-few-hours/): Set a reminder to repeat every 30 minutes, every 2 hours, every 4 hours or any gap you type in. Free Android app with no ads and no account.
+- [A reminder that keeps reminding until you answer it](https://backflippedstudios.com/timer-reminder/reminder-that-keeps-reminding/): A due reminder fills the screen and waits for Taken, Snooze or Skip. Miss it and it is still waiting when you open the app. Free on Android.
+- [A medication reminder for the week after surgery](https://backflippedstudios.com/timer-reminder/post-surgery-medication-reminder/): Keep several medicines on their own intervals after surgery. Timer Reminder alerts you on the schedule you set and logs each answer. Free on Android.
+- [Track which medicine you took when you are alternating](https://backflippedstudios.com/timer-reminder/alternating-medication-tracker/): List two medicines on one reminder and tap the one you took. The next alarm shows what you recorded last time and when. Free on Android, no account.
+- [A water reminder app with no ads and no account](https://backflippedstudios.com/timer-reminder/water-reminder-no-ads/): A plain drink-water reminder at the interval you choose. No ads, no account, no subscription, and nothing leaves your phone. Free on Android.
+- [Repeating reminders with quiet hours](https://backflippedstudios.com/timer-reminder/reminders-with-quiet-hours/): Set quiet hours so repeating reminders stay silent overnight. A reminder that comes due in that window alerts when it ends. Free on Android.
 
 ## Guides
 
-- [How to set a reminder that repeats every few hours on Android](https://acorbin3.github.io/timer-reminder/guides/set-hourly-reminders-on-android/): Android's built-in apps repeat by day. Three ways to get a reminder every hour or every few hours instead.
-- [Interval reminders and clock-time alarms: how they differ](https://acorbin3.github.io/timer-reminder/guides/interval-reminders-vs-clock-alarms/): Clock alarms ring at set times. Interval reminders ring a set gap after the last one. When to use each.
-- [Why phone reminders get missed and how to make them harder to ignore](https://acorbin3.github.io/timer-reminder/guides/why-you-miss-phone-reminders/): Reminders fail when they are quiet, badly timed or gone after one swipe. Practical ways to fix each problem.
-- [Reminder notifications not going off on Android: what to check](https://acorbin3.github.io/timer-reminder/guides/android-reminder-notifications-not-working/): Late, silent or missing reminders on Android usually come down to four settings. Check them in this order.
-- [How to keep track of several medicines after surgery](https://acorbin3.github.io/timer-reminder/guides/keep-track-of-medications-after-surgery/): One list from your discharge papers, one log of every dose and a reminder per medicine. How to set it up.
-- [How to keep track when you are alternating two medicines](https://acorbin3.github.io/timer-reminder/guides/keep-track-of-alternating-medicines/): Record the name and time of every dose in one place, so the last line always shows which medicine came last.
-- [What to do when you can't remember if you took your medicine](https://acorbin3.github.io/timer-reminder/guides/cant-remember-if-i-took-my-medicine/): Do not guess. How to check, who to ask, and simple ways to leave a mark each time you take a dose.
-- [How to remember to drink water during the day](https://acorbin3.github.io/timer-reminder/guides/how-to-remember-to-drink-water/): Keep water in sight, attach it to habits you already have, and add a timed nudge for the long gaps.
-- [How to keep a simple log of when you last did something](https://acorbin3.github.io/timer-reminder/guides/log-when-you-last-did-something/): Three low-effort ways to record when you last did a recurring task, and how to make the habit last.
-- [Quiet hours vs Do Not Disturb: keeping reminders silent at night](https://acorbin3.github.io/timer-reminder/guides/quiet-hours-vs-do-not-disturb/): Do Not Disturb silences the whole phone. Quiet hours hold one app's alerts. What each does to overnight reminders.
-- [How to remind yourself to stand up, stretch and take breaks](https://acorbin3.github.io/timer-reminder/guides/remind-yourself-to-take-breaks/): Pick a gap you will keep to, name the action, and choose a tool that repeats without being restarted.
-- [How to remember to give your pet its medicine](https://acorbin3.github.io/timer-reminder/guides/remember-to-give-pet-medicine/): A chart by the medicine, one person in charge of each dose and a reminder that waits for an answer.
-- [How to keep track of an eye drop schedule](https://acorbin3.github.io/timer-reminder/guides/keep-track-of-eye-drops/): One chart, bottles you can tell apart and a reminder per bottle. Organization tips for an eye drop schedule.
-- [Things worth setting a repeating interval reminder for](https://acorbin3.github.io/timer-reminder/guides/things-to-set-recurring-reminders-for/): Ideas for reminders that repeat every few minutes, hours or days, and the tasks better left to a clock alarm.
+- [How to set a reminder that repeats every few hours on Android](https://backflippedstudios.com/timer-reminder/guides/set-hourly-reminders-on-android/): Android's built-in apps repeat by day. Three ways to get a reminder every hour or every few hours instead.
+- [Interval reminders and clock-time alarms: how they differ](https://backflippedstudios.com/timer-reminder/guides/interval-reminders-vs-clock-alarms/): Clock alarms ring at set times. Interval reminders ring a set gap after the last one. When to use each.
+- [Why phone reminders get missed and how to make them harder to ignore](https://backflippedstudios.com/timer-reminder/guides/why-you-miss-phone-reminders/): Reminders fail when they are quiet, badly timed or gone after one swipe. Practical ways to fix each problem.
+- [Reminder notifications not going off on Android: what to check](https://backflippedstudios.com/timer-reminder/guides/android-reminder-notifications-not-working/): Late, silent or missing reminders on Android usually come down to four settings. Check them in this order.
+- [How to keep track of several medicines after surgery](https://backflippedstudios.com/timer-reminder/guides/keep-track-of-medications-after-surgery/): One list from your discharge papers, one log of every dose and a reminder per medicine. How to set it up.
+- [How to keep track when you are alternating two medicines](https://backflippedstudios.com/timer-reminder/guides/keep-track-of-alternating-medicines/): Record the name and time of every dose in one place, so the last line always shows which medicine came last.
+- [What to do when you can't remember if you took your medicine](https://backflippedstudios.com/timer-reminder/guides/cant-remember-if-i-took-my-medicine/): Do not guess. How to check, who to ask, and simple ways to leave a mark each time you take a dose.
+- [How to remember to drink water during the day](https://backflippedstudios.com/timer-reminder/guides/how-to-remember-to-drink-water/): Keep water in sight, attach it to habits you already have, and add a timed nudge for the long gaps.
+- [How to keep a simple log of when you last did something](https://backflippedstudios.com/timer-reminder/guides/log-when-you-last-did-something/): Three low-effort ways to record when you last did a recurring task, and how to make the habit last.
+- [Quiet hours vs Do Not Disturb: keeping reminders silent at night](https://backflippedstudios.com/timer-reminder/guides/quiet-hours-vs-do-not-disturb/): Do Not Disturb silences the whole phone. Quiet hours hold one app's alerts. What each does to overnight reminders.
+- [How to remind yourself to stand up, stretch and take breaks](https://backflippedstudios.com/timer-reminder/guides/remind-yourself-to-take-breaks/): Pick a gap you will keep to, name the action, and choose a tool that repeats without being restarted.
+- [How to remember to give your pet its medicine](https://backflippedstudios.com/timer-reminder/guides/remember-to-give-pet-medicine/): A chart by the medicine, one person in charge of each dose and a reminder that waits for an answer.
+- [How to keep track of an eye drop schedule](https://backflippedstudios.com/timer-reminder/guides/keep-track-of-eye-drops/): One chart, bottles you can tell apart and a reminder per bottle. Organization tips for an eye drop schedule.
+- [Things worth setting a repeating interval reminder for](https://backflippedstudios.com/timer-reminder/guides/things-to-set-recurring-reminders-for/): Ideas for reminders that repeat every few minutes, hours or days, and the tasks better left to a clock alarm.
 
 ## Every N hours
 
-- [Every N hours: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/): Clock time charts and calculators for every 2, 3, 4, 6, 8 and 12 hours, and more.
-- [Every 2 hours: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-2-hours/): 12 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
-- [Every 3 hours: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-3-hours/): 8 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
-- [Every 4 hours: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-4-hours/): 6 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
-- [Every 5 hours: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-5-hours/): 4 or 5 times a day, on clock times that move daily. Day by day chart and calculator.
-- [Every 6 hours: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-6-hours/): 4 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
-- [Every 8 hours: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-8-hours/): 3 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
-- [Every 10 hours: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-10-hours/): 2 or 3 times a day, on clock times that move daily. Day by day chart and calculator.
-- [Every 12 hours: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-12-hours/): 2 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
-- [Every 24 hours: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-24-hours/): Once a day at a fixed clock time. How that differs from once a day, and a calculator.
-- [Every 36 hours: which days and times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-36-hours/): A day and a half: morning one time, evening the next. Calendar, weekday pattern and calculator.
-- [Every 48 hours: which days and times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-48-hours/): Every other day at the same clock time. Which weekdays it lands on, and a calculator.
-- [Every 72 hours: which days and times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-72-hours/): Every third day at the same clock time. Which weekdays it lands on, and a calculator.
-- [Every hour: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-hour/): 24 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
-- [Every 90 minutes: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-90-minutes/): 16 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
-- [Every 45 minutes: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-45-minutes/): 32 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
-- [Every 30 minutes: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-30-minutes/): 48 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
-- [Every 20 minutes: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-20-minutes/): 72 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
-- [Every 15 minutes: what times is that?](https://acorbin3.github.io/timer-reminder/every-n-hours/every-15-minutes/): 96 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
+- [Every N hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/): Clock time charts and calculators for every 2, 3, 4, 6, 8 and 12 hours, and more.
+- [Every 2 hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-2-hours/): 12 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
+- [Every 3 hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-3-hours/): 8 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
+- [Every 4 hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-4-hours/): 6 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
+- [Every 5 hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-5-hours/): 4 or 5 times a day, on clock times that move daily. Day by day chart and calculator.
+- [Every 6 hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-6-hours/): 4 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
+- [Every 8 hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-8-hours/): 3 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
+- [Every 10 hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-10-hours/): 2 or 3 times a day, on clock times that move daily. Day by day chart and calculator.
+- [Every 12 hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-12-hours/): 2 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
+- [Every 24 hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-24-hours/): Once a day at a fixed clock time. How that differs from once a day, and a calculator.
+- [Every 36 hours: which days and times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-36-hours/): A day and a half: morning one time, evening the next. Calendar, weekday pattern and calculator.
+- [Every 48 hours: which days and times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-48-hours/): Every other day at the same clock time. Which weekdays it lands on, and a calculator.
+- [Every 72 hours: which days and times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-72-hours/): Every third day at the same clock time. Which weekdays it lands on, and a calculator.
+- [Every hour: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-hour/): 24 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
+- [Every 90 minutes: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-90-minutes/): 16 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
+- [Every 45 minutes: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-45-minutes/): 32 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
+- [Every 30 minutes: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-30-minutes/): 48 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
+- [Every 20 minutes: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-20-minutes/): 72 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
+- [Every 15 minutes: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-15-minutes/): 96 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
 
 ## Time calculators
 
-- [Time calculators for hours, intervals and schedules](https://acorbin3.github.io/timer-reminder/time-calculators/): Calculators for adding hours, hours between times, times a day and repeating schedules.
-- [What time will it be in a number of hours?](https://acorbin3.github.io/timer-reminder/time-calculators/what-time-will-it-be/): Add hours and minutes to a start time and see the clock time and the day it lands on.
-- [Hours between two times](https://acorbin3.github.io/timer-reminder/time-calculators/hours-between-two-times/): Hours and minutes between two clock times, as decimal hours too. Works across midnight.
-- [How many times a day is every N hours?](https://acorbin3.github.io/timer-reminder/time-calculators/how-many-times-a-day/): Turn an interval into a count: times in 24 hours and times while you are awake.
-- [Next time calculator](https://acorbin3.github.io/timer-reminder/time-calculators/next-time-calculator/): Last time plus an interval gives the next time and the ones after. Arithmetic only.
-- [How many hours apart is N times a day?](https://acorbin3.github.io/timer-reminder/time-calculators/times-a-day-to-hours/): Turn times a day into hours apart, around the clock or across your waking hours.
-- [Repeating schedule builder](https://acorbin3.github.io/timer-reminder/time-calculators/repeating-schedule-builder/): Start time, interval and an end: get a printable tick-off list of every time.
-- [Countdown to a time](https://acorbin3.github.io/timer-reminder/time-calculators/countdown-to-a-time/): A live countdown in hours, minutes and seconds to any clock time, today or tomorrow.
-- [Online repeating timer](https://acorbin3.github.io/timer-reminder/time-calculators/repeating-timer/): An interval timer in your browser that beeps every few minutes and restarts by itself.
-- [Add or subtract time](https://acorbin3.github.io/timer-reminder/time-calculators/add-or-subtract-time/): Add or subtract hours and minutes from a clock time, or total several lengths of time.
-- [Minutes to hours converter](https://acorbin3.github.io/timer-reminder/time-calculators/minutes-to-hours/): Minutes to hours and minutes, minutes to decimal hours, and back again, with a chart.
-- [Hours to days converter](https://acorbin3.github.io/timer-reminder/time-calculators/hours-to-days/): Convert hours to days and see what weekday and time a number of hours from a start lands on.
-- [24-hour time converter and chart](https://acorbin3.github.io/timer-reminder/time-calculators/24-hour-time-converter/): Convert 24-hour time to AM and PM and back, with a chart of all 24 hours.
+- [Time calculators for hours, intervals and schedules](https://backflippedstudios.com/timer-reminder/time-calculators/): Calculators for adding hours, hours between times, times a day and repeating schedules.
+- [What time will it be in a number of hours?](https://backflippedstudios.com/timer-reminder/time-calculators/what-time-will-it-be/): Add hours and minutes to a start time and see the clock time and the day it lands on.
+- [Hours between two times](https://backflippedstudios.com/timer-reminder/time-calculators/hours-between-two-times/): Hours and minutes between two clock times, as decimal hours too. Works across midnight.
+- [How many times a day is every N hours?](https://backflippedstudios.com/timer-reminder/time-calculators/how-many-times-a-day/): Turn an interval into a count: times in 24 hours and times while you are awake.
+- [Next time calculator](https://backflippedstudios.com/timer-reminder/time-calculators/next-time-calculator/): Last time plus an interval gives the next time and the ones after. Arithmetic only.
+- [How many hours apart is N times a day?](https://backflippedstudios.com/timer-reminder/time-calculators/times-a-day-to-hours/): Turn times a day into hours apart, around the clock or across your waking hours.
+- [Repeating schedule builder](https://backflippedstudios.com/timer-reminder/time-calculators/repeating-schedule-builder/): Start time, interval and an end: get a printable tick-off list of every time.
+- [Countdown to a time](https://backflippedstudios.com/timer-reminder/time-calculators/countdown-to-a-time/): A live countdown in hours, minutes and seconds to any clock time, today or tomorrow.
+- [Online repeating timer](https://backflippedstudios.com/timer-reminder/time-calculators/repeating-timer/): An interval timer in your browser that beeps every few minutes and restarts by itself.
+- [Add or subtract time](https://backflippedstudios.com/timer-reminder/time-calculators/add-or-subtract-time/): Add or subtract hours and minutes from a clock time, or total several lengths of time.
+- [Minutes to hours converter](https://backflippedstudios.com/timer-reminder/time-calculators/minutes-to-hours/): Minutes to hours and minutes, minutes to decimal hours, and back again, with a chart.
+- [Hours to days converter](https://backflippedstudios.com/timer-reminder/time-calculators/hours-to-days/): Convert hours to days and see what weekday and time a number of hours from a start lands on.
+- [24-hour time converter and chart](https://backflippedstudios.com/timer-reminder/time-calculators/24-hour-time-converter/): Convert 24-hour time to AM and PM and back, with a chart of all 24 hours.
 
 ## Printable charts
 
-- [Printable charts and logs](https://acorbin3.github.io/timer-reminder/printable-charts/): Blank one-page charts and logs to print for medicines, water, habits and care routines.
-- [Printable medication log](https://acorbin3.github.io/timer-reminder/printable-charts/medication-log/): A one-page log with a line for each time a medicine is given: date, time, name, initials.
-- [Printable weekly medication chart](https://acorbin3.github.io/timer-reminder/printable-charts/weekly-medication-chart/): One row per medicine and time, with a tick box for each day of the week.
-- [Printable log for alternating two medicines](https://acorbin3.github.io/timer-reminder/printable-charts/alternating-two-medicines-log/): Two side-by-side columns, one per medicine, to record which was given and when.
-- [Printable weekly pill organizer checklist](https://acorbin3.github.io/timer-reminder/printable-charts/weekly-pill-organizer-checklist/): A sheet laid out like a 7-day pill box, with Filled and Taken boxes for each compartment.
-- [Printable medication list](https://acorbin3.github.io/timer-reminder/printable-charts/medication-list/): A blank one-page list of your medicines, allergies and contacts to take to appointments.
-- [Printable eye drops schedule chart](https://acorbin3.github.io/timer-reminder/printable-charts/eye-drops-schedule-chart/): A weekly chart for up to three eye drop bottles, with a circle to tick for each time.
-- [Printable pet medication log](https://acorbin3.github.io/timer-reminder/printable-charts/pet-medication-log/): A two-week chart for a pet's medicine with time and initials for each time of day.
-- [Printable daily water tracker](https://acorbin3.github.io/timer-reminder/printable-charts/daily-water-tracker/): A week of cup outlines to tick off, one row per day, with no targets.
-- [Printable habit tracker by the hour](https://acorbin3.github.io/timer-reminder/printable-charts/habit-tracker-by-the-hour/): A weekly grid with a column for every hour, for habits repeated through the day.
-- [Printable baby feeding and diaper log](https://acorbin3.github.io/timer-reminder/printable-charts/baby-feeding-and-diaper-log/): A one-page daily log with a row per hour for feeds, diapers and sleep.
-- [Printable blood pressure log](https://acorbin3.github.io/timer-reminder/printable-charts/blood-pressure-log/): Fourteen days of morning and evening readings: time, systolic, diastolic, pulse, notes.
-- [Printable temperature log](https://acorbin3.github.io/timer-reminder/printable-charts/temperature-log/): Fourteen rows for readings and medicines given, plus a blank graph you scale yourself.
-- [Printable hourly rounding and turning log](https://acorbin3.github.io/timer-reminder/printable-charts/hourly-rounding-log/): A 24-hour sheet for carers: time checked, position, toilet, drink and initials each hour.
+- [Printable charts and logs](https://backflippedstudios.com/timer-reminder/printable-charts/): Blank one-page charts and logs to print for medicines, water, habits and care routines.
+- [Printable medication log](https://backflippedstudios.com/timer-reminder/printable-charts/medication-log/): A one-page log with a line for each time a medicine is given: date, time, name, initials.
+- [Printable weekly medication chart](https://backflippedstudios.com/timer-reminder/printable-charts/weekly-medication-chart/): One row per medicine and time, with a tick box for each day of the week.
+- [Printable log for alternating two medicines](https://backflippedstudios.com/timer-reminder/printable-charts/alternating-two-medicines-log/): Two side-by-side columns, one per medicine, to record which was given and when.
+- [Printable weekly pill organizer checklist](https://backflippedstudios.com/timer-reminder/printable-charts/weekly-pill-organizer-checklist/): A sheet laid out like a 7-day pill box, with Filled and Taken boxes for each compartment.
+- [Printable medication list](https://backflippedstudios.com/timer-reminder/printable-charts/medication-list/): A blank one-page list of your medicines, allergies and contacts to take to appointments.
+- [Printable eye drops schedule chart](https://backflippedstudios.com/timer-reminder/printable-charts/eye-drops-schedule-chart/): A weekly chart for up to three eye drop bottles, with a circle to tick for each time.
+- [Printable pet medication log](https://backflippedstudios.com/timer-reminder/printable-charts/pet-medication-log/): A two-week chart for a pet's medicine with time and initials for each time of day.
+- [Printable daily water tracker](https://backflippedstudios.com/timer-reminder/printable-charts/daily-water-tracker/): A week of cup outlines to tick off, one row per day, with no targets.
+- [Printable habit tracker by the hour](https://backflippedstudios.com/timer-reminder/printable-charts/habit-tracker-by-the-hour/): A weekly grid with a column for every hour, for habits repeated through the day.
+- [Printable baby feeding and diaper log](https://backflippedstudios.com/timer-reminder/printable-charts/baby-feeding-and-diaper-log/): A one-page daily log with a row per hour for feeds, diapers and sleep.
+- [Printable blood pressure log](https://backflippedstudios.com/timer-reminder/printable-charts/blood-pressure-log/): Fourteen days of morning and evening readings: time, systolic, diastolic, pulse, notes.
+- [Printable temperature log](https://backflippedstudios.com/timer-reminder/printable-charts/temperature-log/): Fourteen rows for readings and medicines given, plus a blank graph you scale yourself.
+- [Printable hourly rounding and turning log](https://backflippedstudios.com/timer-reminder/printable-charts/hourly-rounding-log/): A 24-hour sheet for carers: time checked, position, toilet, drink and initials each hour.
 
 ## Common questions
 
@@ -103,7 +103,7 @@ Timer Reminder is a mobile app by Backflipped Studios LLC (https://backflippedst
 
 # A reminder that repeats every few hours
 
-URL: https://acorbin3.github.io/timer-reminder/reminder-every-few-hours/
+URL: https://backflippedstudios.com/timer-reminder/reminder-every-few-hours/
 
 Timer Reminder is an app that repeats a reminder at whatever gap you type in: every 30 minutes, every 2 hours, every 4 hours, every 3 days. You set the interval once and it keeps going until you pause it or its end date passes. It is free on Android now, and the iPhone version is coming soon.
 
@@ -150,7 +150,7 @@ You can run several reminders side by side, each with its own interval. The dash
 
 # A reminder that keeps reminding until you answer it
 
-URL: https://acorbin3.github.io/timer-reminder/reminder-that-keeps-reminding/
+URL: https://backflippedstudios.com/timer-reminder/reminder-that-keeps-reminding/
 
 Timer Reminder treats a reminder as due until you answer it. While the app is open, the alarm fills the screen with sound and closes only when you tap Taken, Snooze or Skip. With the app closed you get a notification, and it can alert again every interval. It is free on Android now, with iPhone coming soon.
 
@@ -192,7 +192,7 @@ Quiet hours you set in the app also hold alerts until they end. For critical med
 
 # A medication reminder for the week after surgery
 
-URL: https://acorbin3.github.io/timer-reminder/post-surgery-medication-reminder/
+URL: https://backflippedstudios.com/timer-reminder/post-surgery-medication-reminder/
 
 Timer Reminder was built for the week after a surgery, when you have several medicines on different intervals and not much sleep. You enter each one with the interval you were given, and the app reminds you on that schedule and records what you answer. It is a reminder tool, free on Android now, with iPhone coming soon.
 
@@ -240,7 +240,7 @@ Your phone can delay or silence notifications, for example in Do Not Disturb or 
 
 # Track which medicine you took when you are alternating
 
-URL: https://acorbin3.github.io/timer-reminder/alternating-medication-tracker/
+URL: https://backflippedstudios.com/timer-reminder/alternating-medication-tracker/
 
 When you alternate two medicines, it is easy to lose track of which one you took last. In Timer Reminder you list both on one reminder and tap the one you took each time. The next alarm shows what you recorded last time and when. It is a free Android app, with an iPhone version coming soon.
 
@@ -275,7 +275,7 @@ Timer Reminder is a reminder tool. It is not a medical device. The schedule itse
 
 # A water reminder app with no ads and no account
 
-URL: https://acorbin3.github.io/timer-reminder/water-reminder-no-ads/
+URL: https://backflippedstudios.com/timer-reminder/water-reminder-no-ads/
 
 Timer Reminder gives you a plain drink-water reminder at the interval you choose, such as every 30 minutes or every hour. There are no ads, no account and no subscription, and nothing you enter leaves your phone. It reminds you and that is all: it does not count glasses or set goals. Free on Android now, with iPhone coming soon.
 
@@ -312,7 +312,7 @@ Turn on quiet hours for the water reminder, for example from 10:00 PM until 6:00
 
 # Repeating reminders with quiet hours
 
-URL: https://acorbin3.github.io/timer-reminder/reminders-with-quiet-hours/
+URL: https://backflippedstudios.com/timer-reminder/reminders-with-quiet-hours/
 
 Timer Reminder lets you set quiet hours so repeating reminders stay silent overnight or during any daily window you pick. You can set them for the whole app or for a single reminder. A reminder that comes due in quiet hours waits and alerts when they end. The app is free on Android now, with iPhone coming soon.
 
@@ -347,7 +347,7 @@ Quiet hours in the app are separate from your phone's Do Not Disturb settings, w
 
 # How to set a reminder that repeats every few hours on Android
 
-URL: https://acorbin3.github.io/timer-reminder/guides/set-hourly-reminders-on-android/
+URL: https://backflippedstudios.com/timer-reminder/guides/set-hourly-reminders-on-android/
 
 Android has no single switch for a reminder every hour or every 4 hours, because the repeat options in Google Calendar and Google Tasks go by day, week, month or year. You have three workable choices: a row of separate clock alarms, a countdown timer you restart by hand, or an interval reminder app where you type in the gap.
 
@@ -393,7 +393,7 @@ If nothing happens, the cause is usually a phone setting. Notifications may be s
 
 # Interval reminders and clock-time alarms: how they differ
 
-URL: https://acorbin3.github.io/timer-reminder/guides/interval-reminders-vs-clock-alarms/
+URL: https://backflippedstudios.com/timer-reminder/guides/interval-reminders-vs-clock-alarms/
 
 A clock-time alarm goes off at set times of day, such as 8:00 and 2:00, whatever you did in between. An interval reminder goes off a set gap after the last one, such as 4 hours after you last answered it. Use clock times when the hour matters and an interval when the gap matters.
 
@@ -438,7 +438,7 @@ Timer Reminder is a rolling interval reminder app. Every reminder repeats at a g
 
 # Why phone reminders get missed and how to make them harder to ignore
 
-URL: https://acorbin3.github.io/timer-reminder/guides/why-you-miss-phone-reminders/
+URL: https://backflippedstudios.com/timer-reminder/guides/why-you-miss-phone-reminders/
 
 Most missed reminders fail in one of three ways: the alert was too easy to overlook, it arrived when you could not act, or you dismissed it and it never came back. The fixes are to have fewer reminders, make the important ones stand out, and use a tool that keeps a reminder open until you answer it.
 
@@ -482,7 +482,7 @@ Your phone can still silence any app. If alerts are not arriving at all, see the
 
 # Reminder notifications not going off on Android: what to check
 
-URL: https://acorbin3.github.io/timer-reminder/guides/android-reminder-notifications-not-working/
+URL: https://backflippedstudios.com/timer-reminder/guides/android-reminder-notifications-not-working/
 
 When a reminder does not go off on Android, the cause is usually one of four settings: notifications are off for the app, Do Not Disturb is filtering it, a battery setting is holding the app back, or the volume is turned down. Check them in that order. Menu names differ a little between phone makers and Android versions.
 
@@ -527,7 +527,7 @@ If notifications are off for the app, its dashboard shows a banner saying so wit
 
 # How to keep track of several medicines after surgery
 
-URL: https://acorbin3.github.io/timer-reminder/guides/keep-track-of-medications-after-surgery/
+URL: https://backflippedstudios.com/timer-reminder/guides/keep-track-of-medications-after-surgery/
 
 Put every medicine on one written list copied from your discharge instructions, record each dose with the time at the moment you take it, and set a reminder for each medicine so nobody has to work it out from memory. Keep the list, the log and the medicines together in a place that everyone helping you knows about.
 
@@ -573,7 +573,7 @@ Write the last day of each course on the list. When a course ends, cross the med
 
 # How to keep track when you are alternating two medicines
 
-URL: https://acorbin3.github.io/timer-reminder/guides/keep-track-of-alternating-medicines/
+URL: https://backflippedstudios.com/timer-reminder/guides/keep-track-of-alternating-medicines/
 
 Record each dose the moment you take it, with the medicine's name and the time, in one place. The bottom line of that log then always tells you which one came last, and you never have to work it out from memory. The schedule itself has to come from your doctor or pharmacist.
 
@@ -617,7 +617,7 @@ Then fix the gap in the system that let it happen. It is usually a dose given in
 
 # What to do when you can't remember if you took your medicine
 
-URL: https://acorbin3.github.io/timer-reminder/guides/cant-remember-if-i-took-my-medicine/
+URL: https://backflippedstudios.com/timer-reminder/guides/cant-remember-if-i-took-my-medicine/
 
 If you cannot remember whether you took a dose, do not guess. Look for evidence first, then check the leaflet or ask your pharmacist what to do. To stop it happening again, leave a mark every time you take a dose: an empty compartment in a pill organizer, a tick on a chart, or a tap in an app that records the time.
 
@@ -661,7 +661,7 @@ Use one method only. Two half-kept records are worse than one, because when they
 
 # How to remember to drink water during the day
 
-URL: https://acorbin3.github.io/timer-reminder/guides/how-to-remember-to-drink-water/
+URL: https://backflippedstudios.com/timer-reminder/guides/how-to-remember-to-drink-water/
 
 Keep water where you can see it, tie drinking to things you already do, and add a timed nudge for the long stretches when neither of those works. Forgetting usually happens when you are absorbed in something else, so the prompt has to come from outside your head.
 
@@ -710,7 +710,7 @@ You may also want the reminder to stop a while before bedtime, so the last nudge
 
 # How to keep a simple log of when you last did something
 
-URL: https://acorbin3.github.io/timer-reminder/guides/log-when-you-last-did-something/
+URL: https://backflippedstudios.com/timer-reminder/guides/log-when-you-last-did-something/
 
 Record the date and time at the moment you do the thing, in one fixed place, with as little effort as you can manage. A wall calendar, a notes file or a reminder app that logs each completion all work. What matters most is that the entry is made the second the task is done.
 
@@ -754,7 +754,7 @@ Skip anything where the result is obvious by looking. Nobody needs a log to see 
 
 # Quiet hours vs Do Not Disturb: keeping reminders silent at night
 
-URL: https://acorbin3.github.io/timer-reminder/guides/quiet-hours-vs-do-not-disturb/
+URL: https://backflippedstudios.com/timer-reminder/guides/quiet-hours-vs-do-not-disturb/
 
 Do Not Disturb is a phone-wide setting that silences calls and notifications from every app, apart from the exceptions you allow. Quiet hours are a setting inside a single app that stops that app alerting during a daily window. Use Do Not Disturb to protect your sleep from everything, and quiet hours when you want one app's reminders held until morning.
 
@@ -797,7 +797,7 @@ Timer Reminder is a reminder app with quiet hours of the holding kind. Switch on
 
 # How to remind yourself to stand up, stretch and take breaks
 
-URL: https://acorbin3.github.io/timer-reminder/guides/remind-yourself-to-take-breaks/
+URL: https://backflippedstudios.com/timer-reminder/guides/remind-yourself-to-take-breaks/
 
 Set a repeating reminder at a gap you can keep to, decide in advance what you will do when it goes off, and attach the rest of your breaks to things that already interrupt your day. A timed prompt helps because long stretches of focus hide how much time has passed.
 
@@ -841,7 +841,7 @@ It also helps to move the phone out of reach of your mouse hand, so that answeri
 
 # How to remember to give your pet its medicine
 
-URL: https://acorbin3.github.io/timer-reminder/guides/remember-to-give-pet-medicine/
+URL: https://backflippedstudios.com/timer-reminder/guides/remember-to-give-pet-medicine/
 
 Write the vet's instructions on a chart next to where the medicine is kept, have whoever gives a dose mark it straight away, and set a reminder on the phone of the person responsible. In a shared home the common failure is two people each assuming the other gave the dose, or both giving it.
 
@@ -885,7 +885,7 @@ The same kind of record works for feeding and other jobs a household shares. See
 
 # How to keep track of an eye drop schedule
 
-URL: https://acorbin3.github.io/timer-reminder/guides/keep-track-of-eye-drops/
+URL: https://backflippedstudios.com/timer-reminder/guides/keep-track-of-eye-drops/
 
 Write the schedule from your eye clinic on one chart, tick each drop as you put it in, and set a separate reminder for each bottle. Eye drop plans are easy to lose track of because there can be several bottles, each with its own timing, and the timing can change from one week to the next.
 
@@ -924,7 +924,7 @@ If you miss a drop, or cannot tell whether you put one in, follow the written ad
 
 # Things worth setting a repeating interval reminder for
 
-URL: https://acorbin3.github.io/timer-reminder/guides/things-to-set-recurring-reminders-for/
+URL: https://backflippedstudios.com/timer-reminder/guides/things-to-set-recurring-reminders-for/
 
 An interval reminder suits anything where the gap since last time matters more than the time on the clock: drinking water, breaks from the screen, an ice pack routine, a course of medicine, watering plants. If a task belongs to a fixed time of day, a normal alarm or calendar event is the better tool.
 
